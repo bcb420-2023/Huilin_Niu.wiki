@@ -7,10 +7,10 @@
 6. [Next Tasks](#next)
 7. [References](#references)
 
-## Purpose <a name="purpose"></a>
+# Purpose <a name="purpose"></a>
 Purpose
 
-## Duration <a name="duration"></a>
+# Duration <a name="duration"></a>
 Estimated Duration: hr 
 <br>
 Actual Duration: hr 
@@ -20,24 +20,24 @@ Date Started:
 Date Finished: 
 <br>
 
-## Procedure <a name="procedure"></a>
+# Procedure <a name="procedure"></a>
 1.
 2.
 3.
 
-## Result <a name="result"></a>
+# Result <a name="result"></a>
 1.
 2.
 3.
 
-## Conclusion <a name="conclusion"></a>
+# Conclusion <a name="conclusion"></a>
 1.
 2.
 
-## Next Tasks <a name="next"></a>
+# Next Tasks <a name="next"></a>
 1.
 2.
 
-## Reference <a name="reference"></a>
+# Reference <a name="reference"></a>
 
 
