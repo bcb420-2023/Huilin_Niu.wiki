@@ -24,7 +24,7 @@ Date Finished: Jan 10th, 2023
 ** I also needed to update Linux kernel when installing Docker.
 * Create a new image and container from bcb420 Dockerfile. The following command is run in PowerShell.
 <pre style="color: green">
-docker run -e PASSWORD=Niuhl717 --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022
+docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022
 </pre>
 * Document the progress while set up my account. 
 
