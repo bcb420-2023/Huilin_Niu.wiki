@@ -1,30 +1,51 @@
 __TOC__
 
 = Purpose =
-Purpose
+Purpose: Set up GitHub wiki for BCB420 course.
 
 = Duration =
-Estimated Duration: hr 
+Estimated Duration: 1 hr 
 <br>
-Actual Duration: hr 
+Actual Duration: 1.5 hr 
 <br>
-Date Started: 
+Date Started: Jan 7th, 2023
 <br>
-Date Finished: 
+Date Finished: Jan 10th, 2023
 <br>
 
 = Procedure =
+* Submit issue on "Student Wiki repo - issues" to request to be added to the organization.
+* Waiting to be added to the organization.
+* Set up my Student Wiki Page. Added Introduction, Journal and Insights sections.
+* Start a course journal(Account Set Up) on my repo wiki.
+* Add links to my wiki and repo to the main Student Wiki Page.
+* Download Docker
+* Install Docker
+** I also needed to update Linux kernel when installing Docker.
+* Create a new image and container from bcb420 Dockerfile. The following command is run in PowerShell.
+<pre style="color: green">
+docker run -e PASSWORD=Niuhl717 --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022
+</pre>
+* Document the progress while set up my account. 
 
 
 = Result =
-
+* Successfully set up my account
+* Get familiar with MediaWiki editing 
+* Created a template for future journals
+* Finished first course journal
 
 = Conclusion =
-
+* Learned how to write a journal
+* Learned how to edit wiki
+* Learned docker basics
+* Refreshed R basics
 
 = Next Tasks =
-
+Set up Docker and document the progress in course journal.
 
 = Reference =
+Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
 
+Quercus(2023). Course Setup. [[https://q.utoronto.ca/courses/294979/assignments/990543?module_item_id=4287800]]
 
