@@ -28,7 +28,6 @@ docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 </pre>
 * Document the progress while set up my account. 
 
-
 = Result =
 * Successfully set up my account
 * Get familiar with MediaWiki editing 
