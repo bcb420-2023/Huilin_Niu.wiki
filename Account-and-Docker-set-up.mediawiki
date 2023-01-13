@@ -4,13 +4,13 @@ __TOC__
 Purpose: Set up GitHub wiki for BCB420 course.
 
 = Duration =
-Estimated Duration: 1 hr 
+Estimated Duration: 1.5 hr 
 <br>
-Actual Duration: 1.5 hr 
+Actual Duration: 3 hr 
 <br>
 Date Started: Jan 7th, 2023
 <br>
-Date Finished: Jan 10th, 2023
+Date Finished: Jan 12th, 2023
 <br>
 
 = Procedure =
@@ -22,16 +22,19 @@ Date Finished: Jan 10th, 2023
 * Download Docker
 * Install Docker
 ** I also needed to update Linux kernel when installing Docker.
-* Create a new image and container from bcb420 Dockerfile. The following command is run in PowerShell.
+* Create a new folder for BCB420.
+* Create a new image and container from bcb420 Dockerfile. The following command is run in PowerShell after navigating to the correct directory.
 <pre style="color: green">
 docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022
 </pre>
-* Document the progress while set up my account. 
+* Open Localhost:8787 to check if R server is working, and mapped to a correct location.
+* Document the progress while set up my account and Docker. 
 
 = Result =
 * Successfully set up my account
 * Get familiar with MediaWiki editing 
 * Created a template for future journals
+* Docker is installed and working
 * Finished first course journal
 
 = Conclusion =
@@ -41,7 +44,7 @@ docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:87
 * Refreshed R basics
 
 = Next Tasks =
-Set up Docker and document the progress in course journal.
+Do Docker Homework and document the progress in course journal.
 
 = Reference =
 Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
