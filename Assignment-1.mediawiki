@@ -1,0 +1,37 @@
+__TOC__
+
+= Purpose =
+Purpose: Document my progress doing assignment 1
+
+= Duration =
+Estimated Duration: 30hr 
+<br>
+Actual Duration: hr 
+<br>
+Date Started: 2023-02-05
+<br>
+Date Finished: 
+<br>
+
+= Procedure =
+a. Following the "Finding Expression Data" lecture, and make notes and document the process along the way.
+#Tools for finding expression dataset: GEO
+b. Read R markdown tips from Lecture 7
+# Must include: Table of contents, Code chunk specifications, references using bibtex
+
+c. Choose a dataset of native, healthy human cells or tissue
+
+d. Make sure the coverage is as complete as possible
+
+e. Choose high-quality experiments
+= Result =
+
+
+= Conclusion =
+
+
+= Next Tasks =
+
+
+= Reference =
+
