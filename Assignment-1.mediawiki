@@ -15,7 +15,11 @@ Date Finished:
 
 = Procedure =
 a. Following the "Finding Expression Data" lecture, and make notes and document the process along the way.
-#Tools for finding expression dataset: GEO
+# Follow week 4 lecture on finding expression data by using the R package "GEOMetadb".
+# Filter GEO data from the last two years, from RNA seq experiments, from human tissue.
+# Check data with supplementary files(count data), and with sample number greater than 6.
+# Picked GEO dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448 GSE179448].
+# Submitted the GEO dataset for approval, and read the paper while waiting.
 b. Read R markdown tips from Lecture 7
 # Must include: Table of contents, Code chunk specifications, references using bibtex
 
