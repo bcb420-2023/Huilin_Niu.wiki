@@ -19,7 +19,7 @@ Date Finished:
 # Filter GEO data from the last two years, from RNA seq experiments, from human tissue.
 # Check data with supplementary files(count data), and with sample number greater than 6.
 # Picked GEO dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448 GSE179448].
-# Submitted the GEO dataset for analysis.
+# Submitted the GEO dataset for approval, and read the paper while waiting.
 
 = Result =
 
