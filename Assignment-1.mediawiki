@@ -50,6 +50,6 @@ The data cleaning part is very tricky, the formatting and the versions need part
 # Continue with Annotation Journal
 
 = Reference =
-1. Galván-Peña, S., Leon, J., Chowdhary, K., Michelson, D. A., Vijaykumar, B., Yang, L., Magnuson, A. M., Chen, F., Manickas-Hill, Z., Piechocka-Trocha, A., Worrall, D. P., Hall, K. E., Ghebremichael, M., Walker, B. D., Li, J. Z., Yu, X. G., Mathis, D., Benoist, C., Lavin-Parsons, K., … Thomas, M. F. (2021). Profound treg perturbations correlate with covid-19 severity. Proceedings of the National Academy of Sciences, 118(37). [[https://doi.org/10.1073/pnas.2111315118]]
-2. R. Isserlin (2023) BCB420 2023 Winer Course. [[https://q.utoronto.ca/courses/294979]]
+# Galván-Peña, S., Leon, J., Chowdhary, K., Michelson, D. A., Vijaykumar, B., Yang, L., Magnuson, A. M., Chen, F., Manickas-Hill, Z., Piechocka-Trocha, A., Worrall, D. P., Hall, K. E., Ghebremichael, M., Walker, B. D., Li, J. Z., Yu, X. G., Mathis, D., Benoist, C., Lavin-Parsons, K., … Thomas, M. F. (2021). Profound treg perturbations correlate with covid-19 severity. Proceedings of the National Academy of Sciences, 118(37). [[https://doi.org/10.1073/pnas.2111315118]]
+# R. Isserlin (2023) BCB420 2023 Winer Course. [[https://q.utoronto.ca/courses/294979]]
 
