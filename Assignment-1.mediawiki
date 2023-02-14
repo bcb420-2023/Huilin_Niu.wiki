@@ -6,11 +6,11 @@ Purpose: Document my progress doing assignment 1
 = Duration =
 Estimated Duration: 30hr 
 <br>
-Actual Duration: hr 
+Actual Duration: 24hr 
 <br>
 Date Started: 2023-02-05
 <br>
-Date Finished: 
+Date Finished: 2023-02-14
 <br>
 
 = Procedure =
@@ -20,22 +20,36 @@ a. Following the "Finding Expression Data" lecture, and make notes and document 
 # Check data with supplementary files(count data), and with sample number greater than 6.
 # Picked GEO dataset [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179448 GSE179448].
 # Submitted the GEO dataset for approval, and read the paper while waiting.
+# The GEO dataset is approved for the assignment.
 b. Read R markdown tips from Lecture 7
 # Must include: Table of contents, Code chunk specifications, references using bibtex
 
 c. Choose a dataset of native, healthy human cells or tissue
+# The dataset contains four categories of human samples from healthy or COVID patients (healthy, recovered, outpatient, hospitalized), and RNAseq of two different cell types(Treg and Tconv) are done.
+# In the published paper, the authors compared RNAseq data from the Treg cells RNA expression among four groups. Also, they compared Treg cells RNA expression in the same sample groups.
+# There is inconsistency within the dataset in the matrix given in the GEO supplementary file. However, when comparing the metadata file and the RNAseq count data file, the label of the RNA seq experiments seems to be consistent.
 
-d. Make sure the coverage is as complete as possible
+d. Worked on the assignment and documented the progress of the assignment in the R Notebook. During the assignment, I started to have some questions about specific steps.
+# In my dataset, there is no duplicated gene. Because the gene_symbol column is already mapped to HUGO gene symbol when available, the others are left as SEQUENCE.VERSION from GenBank. These seems to be either pseudogenes, contigs, ORF with no regulatory elements. Do I still need to answer this question? How should I find duplicated gene if this is the case?
+# Can we use different format to represent the graph?
+# Do we need to include dispersion graph? Because my samples consists of RNAseq data of two cell types from four different donor groups, how should I build the model? 
+# In identifier mapping part, my dataset seems to be corresponding to different versions of Ensembl, can I combine the results from multiple mapping in the graph? The rest of unmapped portion seems to be cotig, orf with no regulatory regions, and pseudogenes. Do I need to try to map using GenBank ID (SEQUENCE.VERSION)? 
+e. Make sure the coverage is as complete as possible. 
+f. Documented progress in the Notebook when working on it.
 
-e. Choose high-quality experiments
 = Result =
-
+# After normalization which excludes the low counts from the dataset, my total gene changed from 56120 genes to 25501 genes. 
+# After identifier mapping, I was not able to map 5436 genes in the 25501 genes left.
+# There is 20065 genes left after cleaning the data.
 
 = Conclusion =
-
+The data cleaning part is very tricky, the formatting and the versions need particular attention to make sure it is right. I have learnt quite a lot in how to manipulate a dataframe/matrix in R, and become more familiar with using Docker. It is very important to keep the format and the identifier consistent if I were to analyze a dataset, and the versions I used should be noted in either the publications or supplementary data to facilitate other people to do further analysis. 
 
 = Next Tasks =
-
+# Watch Lecture 6
+# Continue with Annotation Journal
 
 = Reference =
+1. Galván-Peña, S., Leon, J., Chowdhary, K., Michelson, D. A., Vijaykumar, B., Yang, L., Magnuson, A. M., Chen, F., Manickas-Hill, Z., Piechocka-Trocha, A., Worrall, D. P., Hall, K. E., Ghebremichael, M., Walker, B. D., Li, J. Z., Yu, X. G., Mathis, D., Benoist, C., Lavin-Parsons, K., … Thomas, M. F. (2021). Profound treg perturbations correlate with covid-19 severity. Proceedings of the National Academy of Sciences, 118(37). [[https://doi.org/10.1073/pnas.2111315118]]
+2. R. Isserlin (2023) BCB420 2023 Winer Course. [[https://q.utoronto.ca/courses/294979]]
 
