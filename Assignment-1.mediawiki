@@ -1,5 +1,7 @@
 __TOC__
 
+=Link to Assignment=
+[[https://github.com/bcb420-2023/Huilin_Niu/blob/e025c3e6aac9775d49c225839ce835e2c864d087/Assignment1/Assignment1.html]]
 = Purpose =
 Purpose: Document my progress doing assignment 1
 
