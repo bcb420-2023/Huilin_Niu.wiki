@@ -38,9 +38,9 @@ e. Make sure the coverage is as complete as possible.
 f. Documented progress in the Notebook when working on it.
 
 = Result =
-# After normalization which excludes the low counts from the dataset, my total gene changed from 56120 genes to 25501 genes. 
-# After identifier mapping, I was not able to map 5436 genes in the 25501 genes left.
-# There is 20065 genes left after cleaning the data.
+# After normalization which excludes the low counts from the dataset, my total gene changed from 56120 genes to 16654 genes. 
+# After identifier mapping, I was not able to map 2154 genes in the 16654 genes left.
+# There is 14500 genes left after cleaning the data.
 
 = Conclusion =
 The data cleaning part is very tricky, the formatting and the versions need particular attention to make sure it is right. I have learnt quite a lot in how to manipulate a dataframe/matrix in R, and become more familiar with using Docker. It is very important to keep the format and the identifier consistent if I were to analyze a dataset, and the versions I used should be noted in either the publications or supplementary data to facilitate other people to do further analysis. 
