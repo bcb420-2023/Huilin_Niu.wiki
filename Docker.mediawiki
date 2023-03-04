@@ -1,0 +1,32 @@
+__TOC__
+
+= Purpose =
+Purpose: Get familiar with Docker.
+
+= Duration =
+Estimated Duration: 1.5 hr 
+<br>
+Actual Duration: 3 hr 
+<br>
+Date Started: Jan 7th, 2023
+<br>
+Date Finished: Mar 4th, 2023
+<br>
+
+= Procedure =
+* 
+
+= Result =
+* 
+
+= Conclusion =
+* 
+
+= Next Tasks =
+Watch lectures and start doing Annotation Homework Assignment
+
+= Reference =
+Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
+
+Quercus(2023). Course Setup. [[https://q.utoronto.ca/courses/294979/assignments/990543?module_item_id=4287800]]
+
