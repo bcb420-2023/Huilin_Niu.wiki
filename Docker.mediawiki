@@ -22,6 +22,7 @@ Date Finished: Mar 4th, 2023
 * Create a container using the image
 > docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 bcb420-docker-image
 * Follow the instructions to create a matrix and compute fold change.
+* Pushed folder on GitHub
 = Result =
 * Successfully created the Dockerfile
 * Create a R Notebook to document my results
