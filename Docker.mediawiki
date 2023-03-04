@@ -14,13 +14,21 @@ Date Finished: Mar 4th, 2023
 <br>
 
 = Procedure =
-* 
-
+* Try to edit DockerFile using Visual Studio Code Editor. However, VS Code will turn the DockerFile into type DockerFile/txt after editing with VScode which makes DockerFile unrecognized by Docker App.
+* Installed wsl to use wsl nano instead to edit the docker file.
+* The command for add DESeq2 from BiocManager, we have to use '' instead of "" around DESeq2
+* Build using command 
+>docker build . -t bcb420-docker-image
+* Create a container using the image
+> docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 bcb420-docker-image
+* Follow the instructions to create a matrix and compute fold change.
 = Result =
-* 
+* Successfully created the Dockerfile
+* Create a R Notebook to document my results
 
 = Conclusion =
-* 
+* Became more familiar with docker
+* Became more familiar with R markdown
 
 = Next Tasks =
 Watch lectures and start doing Annotation Homework Assignment
@@ -28,5 +36,5 @@ Watch lectures and start doing Annotation Homework Assignment
 = Reference =
 Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
 
-Quercus(2023). Course Setup. [[https://q.utoronto.ca/courses/294979/assignments/990543?module_item_id=4287800]]
+Quercus(2023). Docker Homework. [[https://q.utoronto.ca/courses/294979/assignments/996631]]
 
