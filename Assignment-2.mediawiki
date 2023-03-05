@@ -1,0 +1,48 @@
+__TOC__
+
+= Link to Assignment 2 html document =
+[[]]
+
+= Purpose =
+* Differential Gene Expression and Preliminary ORA
+* Rank genes according to differential expression
+* Perform thresholded over-representation analysis to highlight dominant themes in top set of genes
+* 
+
+= Duration =
+Estimated Duration: 1.5 hr 
+<br>
+Actual Duration: 3 hr 
+<br>
+Date Started: Mar 4th, 2023
+<br>
+Date Finished: Mar 4th, 2023
+<br>
+
+= Procedure =
+* Provide a brief introduction section with a summary of the normalization and results in assignment 1(include basic information and assume that the person has not read assignment 1)
+* Differential Gene Expression
+* Define model design to be used to calculate differential expression
+** Revisit MDS plot from Assignment 1 to demonstrate choice of factors in the model
+** Answer questions listed in Quercus
+* Threshold over-representation analysis
+** Pick significantly up-regulated and down-regulated set of genes and perform gene set enrichment analysis
+** Answer questions on Quercus
+* Interpretation
+** Relate results back to initial data and question
+
+
+= Result =
+
+
+= Conclusion =
+* 
+
+= Next Tasks =
+Watch Lecture and start G:Profiler homework
+
+= Reference =
+Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
+
+Quercus(2023). Docker Homework. [[https://q.utoronto.ca/courses/294979/assignments/996631]]
+
