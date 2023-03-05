@@ -22,7 +22,7 @@ Date Finished: Mar 4th, 2023
 = Procedure =
 * Provide a brief introduction section with a summary of the normalization and results in assignment 1(include basic information and assume that the person has not read assignment 1)
 * Differential Gene Expression
-* Define model design to be used to calculate differential expression
+** Define model design to be used to calculate differential expression
 ** Revisit MDS plot from Assignment 1 to demonstrate choice of factors in the model
 ** Answer questions listed in Quercus
 * Threshold over-representation analysis
