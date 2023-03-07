@@ -1,0 +1,40 @@
+__TOC__
+
+= Link to Annotation Resources Homework html document =
+[[]]
+
+= Purpose =
+Purpose: Get familiar with an annotation source.
+
+= Duration =
+Estimated Duration: 1.5 hr 
+<br>
+Actual Duration: 3 hr 
+<br>
+Date Started: Mar 4th, 2023
+<br>
+Date Finished: Mar 4th, 2023
+<br>
+
+= Procedure =
+* 
+
+= Result =
+* What sort of data is it? What sort of information does it offer us?
+* When and where was it published? Was it published?
+* Is this annotation set updated regularly or is it a static source?
+* Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+* How is the data formatted and released? Does it exist in some sort of standard file format?
+* What identifiers are associated with these annotations?
+
+= Conclusion =
+* 
+
+= Next Tasks =
+Watch Lecture and start G:Profiler homework
+
+= Reference =
+Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
+
+Quercus(2023). Docker Homework. [[https://q.utoronto.ca/courses/294979/assignments/996631]]
+
