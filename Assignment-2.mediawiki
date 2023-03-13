@@ -20,6 +20,9 @@ Date Finished: Mar 4th, 2023
 <br>
 
 = Procedure =
+* Go back to the initial process when cleaning the dataset in assignment 1 to rename each sample to make the label more informative and shorter
+** Reformat the data in the step of defining group
+** 
 * Provide a brief introduction section with a summary of the normalization and results in assignment 1(include basic information and assume that the person has not read assignment 1)
 * Differential Gene Expression
 ** Define model design to be used to calculate differential expression
