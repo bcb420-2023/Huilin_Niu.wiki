@@ -1,22 +1,21 @@
 __TOC__
 
 = Link to Assignment 2 html document =
-[[]]
+[[https://github.com/bcb420-2023/Huilin_Niu/blob/aa31db3c486376a3b5c260876e7d88255856f014/Assignment2/Assignment2.html]]
 
 = Purpose =
 * Differential Gene Expression and Preliminary ORA
 * Rank genes according to differential expression
 * Perform thresholded over-representation analysis to highlight dominant themes in top set of genes
-* 
 
 = Duration =
 Estimated Duration: 20 hr 
 <br>
-Actual Duration:  hr 
+Actual Duration: 40 hr 
 <br>
 Date Started: Mar 4th, 2023
 <br>
-Date Finished: Mar 4th, 2023
+Date Finished: Mar 15th, 2023
 <br>
 
 = Procedure =
@@ -35,12 +34,17 @@ Date Finished: Mar 4th, 2023
 * Interpretation
 ** Relate results back to initial data and question
 
-
 = Result =
+*The simple model which only consider the cell type as a contributing factor. When we use the threshold of 0.05, there are 7212 genes that are found to be differntially expressed, and 6411 genes passed correction. When we use the threshold of 0.01, there are 5691 genes that are found to be differntially expressed, and 4981 genes passed correction. The results from the complex model(consider both cell type and donot condition) gives slightly more hits than the simple model. When we use the threshold of 0.05, there are 7259 genes that are found to be differntially expressed, and 6444 genes passed correction. When we use the threshold of 0.01, there are 5740 genes that are found to be differntially expressed, and 5021 genes passed correction. Considering the number of genes found, I increased the threshold to 0.001, and still got hits of 4339 differentially expressed genes, and 3730 of them pass the correction.
+*The samples cluster nicely by cell type. The left side of clustered samples represent regulatory T cell samples from donor samples, whereas the right side of the clustered samples represent conventional T cell samples from donor samples. These two clusters have very different gene expressions. The top halves of the genes are highly expressed in regulatory T cells, but the bottom halves of the genes are highly expressed in conventional T cells.
+*Ranked_genes:There are 1416 GO:BP terms found, 2 KEGG terms, 5 REAC terms, and 5 WP terms found in ranked gene list. Let’s take a closer look by looking at the detailed values.
+*Unregulated_genes: There are 473 GO:BP terms found, 2 KEGG terms, 136 REAC terms, and 4 WP terms found in upregulated genes list.
+*Downregulated_genes:There are 1842 GO:BP terms found, 9 KEGG terms, 14 REAC terms, and 6 WP terms found in downregulated genes list.
+*The over-representation results support the conclusion and the mechanism discussed in the paper. I have identified multiple pathways that are related to the immune system and cell proliferation pathway. The downregulated portion of genes have enriched terms like immune response, which supports the paper’s discovery of very severe T cell expression differences depending on the condition of patients. The upregulated portion of genes have enriched terms like cell proliferation which suggest rapid cell division which can be explained by the virus replication processes.
 
 
 = Conclusion =
-* 
+* Performed both differential gene analysis and threshold over representation analysis. The preliminary results supports the publication.
 
 = Next Tasks =
 Watch Lecture and start G:Profiler homework
