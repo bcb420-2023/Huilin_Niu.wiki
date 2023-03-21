@@ -53,8 +53,7 @@ Date Finished: Mar 21st, 2023
 
 ** Mucinous carcinoma: Mucinous carcinoma is enriched in pathways related to mucin secretion and differentiation, such as the Wnt signaling pathway. Biological process GO terms associated with mucinous carcinoma include epithelial cell differentiation, mucin secretion, and regulation of the Notch signaling pathway.
 
-** According to the information above, I believe this gene list most likely belongs to endometrioid carcinoma subtype since the results have 
-PI3K/AKT/mTOR pathway and negative regulation of cell adhesion in the resutls.
+** According to the information above, I believe this gene list most likely belongs to endometrioid carcinoma subtype since the results have PI3K/AKT/mTOR pathway and negative regulation of cell adhesion in the results.
 
 * Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
