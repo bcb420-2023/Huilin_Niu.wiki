@@ -6,28 +6,45 @@ Purpose: Access and learn about an annotation resource.
 = Duration =
 Estimated Duration: 2 hr 
 <br>
-Actual Duration:  hr 
+Actual Duration:  1.5hr 
 <br>
 Date Started: Mar 20th, 2023
 <br>
-Date Finished: Mar 10th, 2023
+Date Finished: Mar 20th, 2023
 <br>
 
 = Procedure =
-* 
+* Find an annotation resources related to immune system
+* Browse the annotation resource and see what it does.
 * Fill out the Annotation Survey
 
 
 = Result =
 * What sort of data is it?
+Because my dataset is regulatory t cells and conventional t cells sequencing data from donors with different health conditions related to COVID 19. I am interested in an annotation resource that is related to the immune system. Here, innateDB is a annotation resource that is developed to facilitate systems level investigations of the mammalian innate immune response. It incorporates information from interactions and signaling response involved in the innate system from multiple databases.
 * When and where was it published? Was it published?
+It was published and updated throughout the years. Notably, their IMEx compliant curated interactions via EBI is updated weekly.
+**Breuer et al., InnateDB: systems biology of innate immunity and beyond - recent updates and continuing curation. Nucl. Acids Res. (2013) 41 (D1)
+**Frias et al., CerebralWeb: a Cytoscape.js plug-in to visualize networks stratified by subcellular localization. Database 2015; May 7 
+**Lynn et al., InnateDB: facilitating systems-level analyses of the mammalian innate immune response. Molecular Systems Biology 2008; 4:218
+**Lynn et al., Curating the Innate Immunity Interactome. BMC Systems Biology 2010; 4:117.
+
 * Is this annotation set updated regularly or is it a static source?
+** This resource is being updated regularly, and sometimes, they perform bigger updates and have them published as well. 
+
 * Where can I find this data?(link to download web address or ftp site or publication)
+** This annotation resource can be found at [[https://www.innatedb.com/index.jsp]]
+** The data can be downloaded directly from the website [[https://www.innatedb.com/redirect.do?go=downloadCurated]]
 * How is the data formatted and released? Does it exist in some sort of standard file format?
+** The data can be retrieved using web browser. 
+** It exist in XML and TAB format for download.
+** It can also be accessed PSI-MITAB through REST interface.
+
 * What identifiers are associated with these annotations?
+** HUGO gene identifier and Ensembl ID are associated with these annotations.
 
 = Conclusion =
-* 
+* This annotation resource InnateDB could be a useful resource when we are trying to annotate a set of genes related to immune system. Because the database updates their interactome data weekly, it could be useful to do an exploratory analysis on a gene set regarding immune system. 
 
 = Next Tasks =
 Watch lectures and start doing g:Profiler Homework Assignment
