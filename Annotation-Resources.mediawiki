@@ -21,9 +21,9 @@ Date Finished: Mar 20th, 2023
 
 = Result =
 * What sort of data is it?
-Because my dataset is regulatory t cells and conventional t cells sequencing data from donors with different health conditions related to COVID 19. I am interested in an annotation resource that is related to the immune system. Here, innateDB is a annotation resource that is developed to facilitate systems level investigations of the mammalian innate immune response. It incorporates information from interactions and signaling response involved in the innate system from multiple databases.
+**Because my dataset is regulatory t cells and conventional t cells sequencing data from donors with different health conditions related to COVID 19. I am interested in an annotation resource that is related to the immune system. Here, innateDB is a annotation resource that is developed to facilitate systems level investigations of the mammalian innate immune response. It incorporates information from interactions and signaling response involved in the innate system from multiple databases.
 * When and where was it published? Was it published?
-It was published and updated throughout the years. Notably, their IMEx compliant curated interactions via EBI is updated weekly.
+**It was published and updated throughout the years. Notably, their IMEx compliant curated interactions via EBI is updated weekly.
 **Breuer et al., InnateDB: systems biology of innate immunity and beyond - recent updates and continuing curation. Nucl. Acids Res. (2013) 41 (D1)
 **Frias et al., CerebralWeb: a Cytoscape.js plug-in to visualize networks stratified by subcellular localization. Database 2015; May 7 
 **Lynn et al., InnateDB: facilitating systems-level analyses of the mammalian innate immune response. Molecular Systems Biology 2008; 4:218
