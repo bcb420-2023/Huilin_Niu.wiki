@@ -14,20 +14,67 @@ Date Finished: Mar 21st, 2023
 <br>
 
 = Procedure =
-* 
+* Watch g:Profiler lecture content
+* Download genelist.txt
+* Run genelist.txt in g:Profiler using the following parameters:
+** Data sources : Reactome, Go biologoical process, and Wiki pathways
+** Multiple hypothesis testing - Benjamini hochberg
+** Threshold set as 0.5
 
 = Result =
 * What is the top term returned in each data source?
+** The term size is set as 1-300 to get more specific terms
+** GO:BP: regulation of leukocyte proliferation
+** REAC: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
+** WikiPathway: TYROBP causal network in microglia
+
 * How many genes are in each of the above genesets returned?
+** GO:BP: regulation of leukocyte proliferation)(426)
+** REAC: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell(330)
+** WikiPathway: TYROBP causal network in microglia(289)
+
 * How many genes from our query are found in the above genesets?
+** GO:BP: regulation of leukocyte proliferation)(60)
+** REAC: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell(46)
+** WikiPathway: TYROBP causal network in microglia(27)
+
 * Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+** The top term became more specific in GO:BP but did not change for the other two annotation resource.
+** GO:BP: antigen processing and presentation
+** REAC: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
+** WikiPathway: TYROBP causal network in microglia
+
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+** High-grade serous carcinoma (HGSC): HGSC is enriched in DNA damage response pathways, including homologous recombination repair and cell cycle checkpoints. Biological process GO terms associated with HGSC include DNA repair, response to DNA damage stimulus, and cell cycle regulation.
+
+** Endometrioid carcinoma: Endometrioid carcinoma is enriched in pathways related to estrogen signaling, such as the PI3K/AKT/mTOR pathway. Biological process GO terms associated with endometrioid carcinoma include hormone metabolism and response, cell adhesion, and regulation of the epithelial to mesenchymal transition.
+
+** Clear cell carcinoma: Clear cell carcinoma is enriched in pathways related to glycolysis and lipid metabolism, such as the AMPK and PPAR signaling pathways. Biological process GO terms associated with clear cell carcinoma include lipid metabolism, response to oxidative stress, and regulation of autophagy.
+
+** Mucinous carcinoma: Mucinous carcinoma is enriched in pathways related to mucin secretion and differentiation, such as the Wnt signaling pathway. Biological process GO terms associated with mucinous carcinoma include epithelial cell differentiation, mucin secretion, and regulation of the Notch signaling pathway.
+
+** According to the information above, I believe this gene list most likely belongs to endometrioid carcinoma subtype since the results have 
+PI3K/AKT/mTOR pathway and negative regulation of cell adhesion in the resutls.
+
 * Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
+**There is no term found to be associated with TFEC using term size 5-200, and 1-300.
+
+**When increasing the term size to 5000, 7 terms are found to be associated with TFEC: 
+***response to stress
+***positive regulation of macromolecule metabolic process
+***positive regulation of metabolic process
+***negative regulation of cellular process
+***positive regulation of nitrogen compound metabolic process
+***negative regulation of metabolic process
+***positive regulation of cellular metabolic process
+***Overall, these terms are really general and does not give any specific information.
+
 = Conclusion =
-* 
+* g:Profiler gives many terms but it is very hard to visualize them.
+* I think there is limited prediction can be done for g:Profiler, but it mainly focuses on annotate genes.
 
 = Next Tasks =
-
+* Watch lecture on GESA and do GESA homework.
 = Reference =
 Quercus(2023). Homework assignment(Journal entry) - G:Profiler [[https://q.utoronto.ca/courses/294979/assignments/990548?module_item_id=4287868]]
