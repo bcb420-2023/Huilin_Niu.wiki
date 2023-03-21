@@ -50,7 +50,10 @@ It was published and updated throughout the years. Notably, their IMEx compliant
 Watch lectures and start doing g:Profiler Homework Assignment
 
 = Reference =
+Breuer et al., InnateDB: systems biology of innate immunity and beyond - recent updates and continuing curation. Nucl. Acids Res. (2013) 41 (D1)
+
+InnateDB. Retrieved March 20, 2023, from [[https://www.innatedb.com/redirect.do?go=aboutIDB]]
+
 Isserlin, R. (2023). Unit 2-R Basics [[https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]]
 
 Quercus(2023). Docker Homework. [[https://q.utoronto.ca/courses/294979/assignments/996631]]
-
