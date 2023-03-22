@@ -39,6 +39,9 @@ Date Finished: Mar 21st, 2023
 ** What is the top gene associated with this geneset?
 ***FBN1
 * Question 3: What is the top gene set returned for the Immunoreactive subtype?
+**HALLMARK_INTERFERON_ALPHA_RESPONSE
+**or MSIGDB_C2
+**or HALLMARK_INTERFERON_ALPHA_RESPONSE
 ** What is its pvalue, ES, NES, and FDR associated with it?
 ***Enrichment Score (ES): -0.86
 ***Normalized Enrichment Score (NES): -2.92
