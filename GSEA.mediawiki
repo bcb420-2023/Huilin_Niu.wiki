@@ -1,0 +1,59 @@
+__TOC__
+
+= Purpose =
+Purpose: 
+*Be familiar with GSEA
+
+= Duration =
+Estimated Duration: 2 hr 
+<br>
+Actual Duration:  1.5hr 
+<br>
+Date Started: Mar 21th, 2023
+<br>
+Date Finished: Mar 21st, 2023
+<br>
+
+= Procedure =
+* Download the ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes.
+* Parameters:
+**genesets from the baderlab geneset collection from March 1, 2021 containing GO biological process, no IEA and pathways
+**Maximum geneset size of 200
+**Minimum geneset size of 15
+**gene set permutation 1000
+= Result =
+* Question 1: Explain the reasons for using each of the above parameters
+**According to the "Best Practices for Creating and Running Your Ranked List" in the [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html GSEA User Guide], the geneset we used is the suggested one in Quercus. The number of permutations specifies the number of geneset permutations to perform in assessing the statistical significance of the enrichment score. The GSEA suggested to start the permutation at 10, and increased it to 1000 after a successful run. 
+**The rationale for specifying a max and min geneset is to avoid gene sets that are either too specific or too general. If a gene set is too small, it may represent a very specific biological process or pathway that may not be biologically relevant. On the other hand, if a gene set is too large, it may represent a very general biological process or pathway that may not provide any meaningful insights into the data. Therefore, setting a max and min geneset provides a way to filter out gene sets that are too small or too large and focus on gene sets that are more biologically relevant and informative. The specific values for max and min geneset will depend on the nature of the data and the specific research question being addressed. In this case, the min 15 and max 200 is suggested by the Homework assignment.
+* Question 2: What is the top gene set returned for the Mesenchymal sub type?
+**HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+**or MSIGDB_C2
+**or HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION	
+** What is its pvalue, ES, NES, and FDR associated with it?
+***Enrichment Score (ES): 0.86
+***Normalized Enrichment Score (NES): 2.55
+***P value: 0.000
+***FDR q-value: 0.000
+** How many genes in its leading edge?
+***145
+** What is the top gene associated with this geneset?
+***FBN1
+* Question 3: What is the top gene set returned for the Immunoreactive subtype?
+** What is its pvalue, ES, NES, and FDR associated with it?
+***Enrichment Score (ES): -0.86
+***Normalized Enrichment Score (NES): -2.92
+***P value: 0.000
+***FDR q-value: 0.000
+** How many genes in its leading edge?
+***79
+** What is the top gene associated with this geneset?
+***PROCR
+
+
+= Conclusion =
+* Become familiar with the the process of running a GSEA workflow.
+
+= Next Tasks =
+* Watch lecture and work on assignment 3.
+= Reference =
+Quercus(2023). Homework assignment(Journal entry) - GESA [[https://q.utoronto.ca/courses/294979/assignments/990549?module_item_id=4287880]]
