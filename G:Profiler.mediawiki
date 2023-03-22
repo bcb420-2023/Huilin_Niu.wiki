@@ -45,15 +45,15 @@ Date Finished: Mar 21st, 2023
 ** WikiPathway: TYROBP causal network in microglia
 
 * Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-** High-grade serous carcinoma (HGSC): HGSC is enriched in DNA damage response pathways, including homologous recombination repair and cell cycle checkpoints. Biological process GO terms associated with HGSC include DNA repair, response to DNA damage stimulus, and cell cycle regulation.
+**Immunoreactive: This subtype is characterized by the upregulation of immune-related genes.
 
-** Endometrioid carcinoma: Endometrioid carcinoma is enriched in pathways related to estrogen signaling, such as the PI3K/AKT/mTOR pathway. Biological process GO terms associated with endometrioid carcinoma include hormone metabolism and response, cell adhesion, and regulation of the epithelial to mesenchymal transition.
+**Mesenchymal: This subtype is characterized by the upregulation of genes related to extracellular matrix remodeling, cell motility, and mesenchymal differentiation. 
 
-** Clear cell carcinoma: Clear cell carcinoma is enriched in pathways related to glycolysis and lipid metabolism, such as the AMPK and PPAR signaling pathways. Biological process GO terms associated with clear cell carcinoma include lipid metabolism, response to oxidative stress, and regulation of autophagy.
+**Differentiated: This subtype is characterized by the upregulation of genes related to estrogen signaling.
 
-** Mucinous carcinoma: Mucinous carcinoma is enriched in pathways related to mucin secretion and differentiation, such as the Wnt signaling pathway. Biological process GO terms associated with mucinous carcinoma include epithelial cell differentiation, mucin secretion, and regulation of the Notch signaling pathway.
+**Proliferative: This subtype is characterized by the upregulation of genes related to cell cycle progression.
 
-** According to the information above, I believe this gene list most likely belongs to endometrioid carcinoma subtype since the results have PI3K/AKT/mTOR pathway and negative regulation of cell adhesion in the results.
+** According to the information above, I believe this gene list most likely belongs to immunoreactive subtype since the results includes many terms that related to immune response and regulatory of t cells and b cells.
 
 * Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
