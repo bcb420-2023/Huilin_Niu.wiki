@@ -1,0 +1,44 @@
+__TOC__
+
+= Link to Assignment 2 html document =
+[[]]
+
+= Purpose =
+* Summarize the results from Assignment 1 and Assignment 2
+* Perform Non-thresholded Gene set Enrichment Analysis
+
+= Duration =
+Estimated Duration: 20 hr 
+<br>
+Actual Duration: 30 hr 
+<br>
+Date Started: April 2st, 2023
+<br>
+Date Finished: April 4th, 2023
+<br>
+
+= Procedure =
+* Go back to the initial process when cleaning the dataset in assignment 2 to generate a file that contains non-thresholded gene list.
+* Write a summary of Assignment 1 and 2 from previous results.
+* Conduct non-thresholded gene set enrichment analysis using the ranked set of genes from Assignment#2.
+** Summarize the enrichment results
+** Answer questions regarding the analysis on Quercus
+* Visualize the gene set enrichment analysis in cytoscape
+** Create an enrichment map
+** Annotate your network
+** Make a publication ready figure
+** Collapse the network to a theme network
+* Interpretation and detailed view of results
+** Analyze the results
+** Perform a post analysis/choose a specific pathway/theme to investigate in more details
+
+= Result =
+*
+
+= Conclusion =
+* Performed non-threshold analysis and visualize the results using Cytoscape EnrichmentMap App.
+
+
+= Reference =
+Quercus(2023). Assignment 3. [[https://q.utoronto.ca/courses/294979/assignments/996631]]
+
