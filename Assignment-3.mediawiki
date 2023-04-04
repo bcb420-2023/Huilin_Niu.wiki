@@ -35,6 +35,9 @@ Date Finished: April 4th, 2023
 = Result =
 *
 
+= Troubleshooting =
+* This error keeps occur every time I use text connection.
+** Found more than one class "textConnection" in cache; using the first, from namespace 'RJSONIO'. Also defined by ‘BiocGenerics’
 = Conclusion =
 * Performed non-threshold analysis and visualize the results using Cytoscape EnrichmentMap App.
 
