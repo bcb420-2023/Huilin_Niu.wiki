@@ -1,7 +1,7 @@
 __TOC__
 
-= Link to Assignment 2 html document =
-[[]]
+= Link to Assignment 3 html document =
+[[https://github.com/bcb420-2023/Huilin_Niu/blob/b6c0966f9c3d346ff96a436490f06531ed0fab3f/Assignment3/Assignment3.html]]
 
 = Purpose =
 * Summarize the results from Assignment 1 and Assignment 2
@@ -33,11 +33,13 @@ Date Finished: April 4th, 2023
 ** Perform a post analysis/choose a specific pathway/theme to investigate in more details
 
 = Result =
-*
+* The enrichment results supports the conclusion in the paper, which is profound regulatory T cells and conventional T cells perturbations among samples in different coditions. However, I found the results from GSEA analysis are better from those in g:Profiler. They are able to provide more details regarding more specific pathways, and matched to more specific terms that is related to the paper “SARS-Cov2”. Multiple pathways related to the immune system are found. There are multiple publications that also find evidence that immune response are downregulated in COVID patients which supports my findings here. However, there is no evidence showing that there will be upregulation of cell proliferation in COVID patients. This could be explained by how the virus can use cell cycle arrest to promote replication of viral factors, for example the enriched terms on regulation of G0/G1 transition in our gsea analysis.
 
 = Troubleshooting =
 * This error keeps occur every time I use text connection.
 ** Found more than one class "textConnection" in cache; using the first, from namespace 'RJSONIO'. Also defined by ‘BiocGenerics’
+** Have to lower p and q value a couple times to get results for visualizing in Cytoscape
+
 = Conclusion =
 * Performed non-threshold analysis and visualize the results using Cytoscape EnrichmentMap App.
 
